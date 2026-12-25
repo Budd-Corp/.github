@@ -10,13 +10,12 @@ Budd Corp is not a corporation. There's no headquarters, no board and no stock. 
 | --- | --- | --- |
 | [**Proxy Browser**](https://github.com/Budd-Corp/Proxy-Browser) | A browser inside a web page with an integrated proxy | Rounds to 0% |
 
-*The entire product line fits in one row. We call this "focus".*
-
 ## Our values
 
 - 🤝 **Synergy.** We don't know what it means either.
 - 📈 **Growth.** The number of repos went up once.
 - 🔍 **Transparency.** See the first line of this README.
+- 🧘 **Focus.** A single product.
 - 🚀 **Moving fast.** "Hey Claude, ..."
 
 ## Investor relations
